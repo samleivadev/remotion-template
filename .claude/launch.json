@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "remotion-studio",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "studio", "--", "--no-open", "--port=3000"],
+      "port": 3000
+    },
+    {
+      "name": "remotion-studio-git-bash",
+      "runtimeExecutable": "C:\\Program Files\\Git\\bin\\bash.exe",
+      "runtimeArgs": ["-lic", "npm run studio -- --no-open --port=3000"],
+      "port": 3000
+    }
+  ]
+}
